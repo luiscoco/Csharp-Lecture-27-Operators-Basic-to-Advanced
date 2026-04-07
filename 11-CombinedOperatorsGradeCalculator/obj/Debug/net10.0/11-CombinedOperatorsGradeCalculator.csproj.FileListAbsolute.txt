@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\bin\Debug\net10.0\11-CombinedOperatorsGradeCalculator.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\bin\Debug\net10.0\11-CombinedOperatorsGradeCalculator.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\bin\Debug\net10.0\11-CombinedOperatorsGradeCalculator.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\bin\Debug\net10.0\11-CombinedOperatorsGradeCalculator.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\bin\Debug\net10.0\11-CombinedOperatorsGradeCalculator.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\11-CombinedOperatorsGradeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\11-CombinedOperatorsGradeCalculator.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\11-CombinedOperatorsGradeCalculator.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\11-CombinedOperatorsGradeCalculator.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\11-CombinedOperatorsGradeCalculator.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\refint\11-CombinedOperatorsGradeCalculator.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\11-CombinedOperatorsGradeCalculator.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\11-CombinedOperatorsGradeCalculator.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\11-CombinedOperatorsGradeCalculator\obj\Debug\net10.0\ref\11-CombinedOperatorsGradeCalculator.dll

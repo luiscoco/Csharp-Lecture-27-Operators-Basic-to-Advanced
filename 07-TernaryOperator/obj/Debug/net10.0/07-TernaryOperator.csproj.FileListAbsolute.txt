@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\bin\Debug\net10.0\07-TernaryOperator.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\bin\Debug\net10.0\07-TernaryOperator.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\bin\Debug\net10.0\07-TernaryOperator.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\bin\Debug\net10.0\07-TernaryOperator.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\bin\Debug\net10.0\07-TernaryOperator.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\07-TernaryOperator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\07-TernaryOperator.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\07-TernaryOperator.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\07-TernaryOperator.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\07-TernaryOperator.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\refint\07-TernaryOperator.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\07-TernaryOperator.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\07-TernaryOperator.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\07-TernaryOperator\obj\Debug\net10.0\ref\07-TernaryOperator.dll

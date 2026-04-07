@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\bin\Debug\net10.0\03-ComparisonOperators.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\bin\Debug\net10.0\03-ComparisonOperators.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\bin\Debug\net10.0\03-ComparisonOperators.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\bin\Debug\net10.0\03-ComparisonOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\bin\Debug\net10.0\03-ComparisonOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\03-ComparisonOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\03-ComparisonOperators.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\03-ComparisonOperators.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\03-ComparisonOperators.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\03-ComparisonOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\refint\03-ComparisonOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\03-ComparisonOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\03-ComparisonOperators.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\03-ComparisonOperators\obj\Debug\net10.0\ref\03-ComparisonOperators.dll

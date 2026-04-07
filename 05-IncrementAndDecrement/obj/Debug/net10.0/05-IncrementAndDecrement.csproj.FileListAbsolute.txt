@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\bin\Debug\net10.0\05-IncrementAndDecrement.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\bin\Debug\net10.0\05-IncrementAndDecrement.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\bin\Debug\net10.0\05-IncrementAndDecrement.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\bin\Debug\net10.0\05-IncrementAndDecrement.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\bin\Debug\net10.0\05-IncrementAndDecrement.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\05-IncrementAndDecrement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\05-IncrementAndDecrement.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\05-IncrementAndDecrement.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\05-IncrementAndDecrement.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\05-IncrementAndDecrement.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\refint\05-IncrementAndDecrement.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\05-IncrementAndDecrement.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\05-IncrementAndDecrement.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\05-IncrementAndDecrement\obj\Debug\net10.0\ref\05-IncrementAndDecrement.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\bin\Debug\net10.0\13-CommonMistakesExercise.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\bin\Debug\net10.0\13-CommonMistakesExercise.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\bin\Debug\net10.0\13-CommonMistakesExercise.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\bin\Debug\net10.0\13-CommonMistakesExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\bin\Debug\net10.0\13-CommonMistakesExercise.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\13-CommonMistakesExercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\13-CommonMistakesExercise.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\13-CommonMistakesExercise.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\13-CommonMistakesExercise.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\13-CommonMistakesExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\refint\13-CommonMistakesExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\13-CommonMistakesExercise.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\13-CommonMistakesExercise.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\13-CommonMistakesExercise\obj\Debug\net10.0\ref\13-CommonMistakesExercise.dll

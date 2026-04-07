@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\bin\Debug\net10.0\10-OperatorPrecedence.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\bin\Debug\net10.0\10-OperatorPrecedence.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\bin\Debug\net10.0\10-OperatorPrecedence.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\bin\Debug\net10.0\10-OperatorPrecedence.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\bin\Debug\net10.0\10-OperatorPrecedence.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\10-OperatorPrecedence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\10-OperatorPrecedence.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\10-OperatorPrecedence.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\10-OperatorPrecedence.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\10-OperatorPrecedence.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\refint\10-OperatorPrecedence.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\10-OperatorPrecedence.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\10-OperatorPrecedence.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\10-OperatorPrecedence\obj\Debug\net10.0\ref\10-OperatorPrecedence.dll

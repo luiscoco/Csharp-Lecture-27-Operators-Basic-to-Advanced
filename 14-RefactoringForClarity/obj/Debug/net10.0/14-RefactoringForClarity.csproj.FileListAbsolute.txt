@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\bin\Debug\net10.0\14-RefactoringForClarity.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\bin\Debug\net10.0\14-RefactoringForClarity.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\bin\Debug\net10.0\14-RefactoringForClarity.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\bin\Debug\net10.0\14-RefactoringForClarity.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\bin\Debug\net10.0\14-RefactoringForClarity.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\14-RefactoringForClarity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\14-RefactoringForClarity.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\14-RefactoringForClarity.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\14-RefactoringForClarity.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\14-RefactoringForClarity.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\refint\14-RefactoringForClarity.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\14-RefactoringForClarity.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\14-RefactoringForClarity.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\14-RefactoringForClarity\obj\Debug\net10.0\ref\14-RefactoringForClarity.dll

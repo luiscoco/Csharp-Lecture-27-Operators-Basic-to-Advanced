@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\bin\Debug\net10.0\02-AssignmentAndCompoundOperators.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\bin\Debug\net10.0\02-AssignmentAndCompoundOperators.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\bin\Debug\net10.0\02-AssignmentAndCompoundOperators.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\bin\Debug\net10.0\02-AssignmentAndCompoundOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\bin\Debug\net10.0\02-AssignmentAndCompoundOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\02-AssignmentAndCompoundOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\02-AssignmentAndCompoundOperators.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\02-AssignmentAndCompoundOperators.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\02-AssignmentAndCompoundOperators.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\02-AssignmentAndCompoundOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\refint\02-AssignmentAndCompoundOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\02-AssignmentAndCompoundOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\02-AssignmentAndCompoundOperators.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\02-AssignmentAndCompoundOperators\obj\Debug\net10.0\ref\02-AssignmentAndCompoundOperators.dll

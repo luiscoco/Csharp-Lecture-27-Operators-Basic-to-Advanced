@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\bin\Debug\net10.0\06-PrefixVsPostfix.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\bin\Debug\net10.0\06-PrefixVsPostfix.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\bin\Debug\net10.0\06-PrefixVsPostfix.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\bin\Debug\net10.0\06-PrefixVsPostfix.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\bin\Debug\net10.0\06-PrefixVsPostfix.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\06-PrefixVsPostfix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\06-PrefixVsPostfix.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\06-PrefixVsPostfix.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\06-PrefixVsPostfix.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\06-PrefixVsPostfix.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\refint\06-PrefixVsPostfix.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\06-PrefixVsPostfix.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\06-PrefixVsPostfix.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\06-PrefixVsPostfix\obj\Debug\net10.0\ref\06-PrefixVsPostfix.dll

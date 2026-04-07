@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\bin\Debug\net10.0\04-LogicalOperators.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\bin\Debug\net10.0\04-LogicalOperators.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\bin\Debug\net10.0\04-LogicalOperators.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\bin\Debug\net10.0\04-LogicalOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\bin\Debug\net10.0\04-LogicalOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\04-LogicalOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\04-LogicalOperators.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\04-LogicalOperators.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\04-LogicalOperators.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\04-LogicalOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\refint\04-LogicalOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\04-LogicalOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\04-LogicalOperators.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\04-LogicalOperators\obj\Debug\net10.0\ref\04-LogicalOperators.dll

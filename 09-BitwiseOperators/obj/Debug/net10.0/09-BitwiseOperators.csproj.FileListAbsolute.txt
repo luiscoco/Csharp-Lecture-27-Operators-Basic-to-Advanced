@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\bin\Debug\net10.0\09-BitwiseOperators.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\bin\Debug\net10.0\09-BitwiseOperators.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\bin\Debug\net10.0\09-BitwiseOperators.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\bin\Debug\net10.0\09-BitwiseOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\bin\Debug\net10.0\09-BitwiseOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\09-BitwiseOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\09-BitwiseOperators.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\09-BitwiseOperators.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\09-BitwiseOperators.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\09-BitwiseOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\refint\09-BitwiseOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\09-BitwiseOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\09-BitwiseOperators.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\09-BitwiseOperators\obj\Debug\net10.0\ref\09-BitwiseOperators.dll

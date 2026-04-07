@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\bin\Debug\net10.0\15-FinalMiniProject.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\bin\Debug\net10.0\15-FinalMiniProject.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\bin\Debug\net10.0\15-FinalMiniProject.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\bin\Debug\net10.0\15-FinalMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\bin\Debug\net10.0\15-FinalMiniProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\15-FinalMiniProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\15-FinalMiniProject.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\15-FinalMiniProject.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\15-FinalMiniProject.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\15-FinalMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\refint\15-FinalMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\15-FinalMiniProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\15-FinalMiniProject.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\15-FinalMiniProject\obj\Debug\net10.0\ref\15-FinalMiniProject.dll

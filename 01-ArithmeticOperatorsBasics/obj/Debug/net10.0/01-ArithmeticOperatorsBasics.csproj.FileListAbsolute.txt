@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\bin\Debug\net10.0\01-ArithmeticOperatorsBasics.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\bin\Debug\net10.0\01-ArithmeticOperatorsBasics.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\bin\Debug\net10.0\01-ArithmeticOperatorsBasics.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\bin\Debug\net10.0\01-ArithmeticOperatorsBasics.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\bin\Debug\net10.0\01-ArithmeticOperatorsBasics.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\01-ArithmeticOperatorsBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\01-ArithmeticOperatorsBasics.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\01-ArithmeticOperatorsBasics.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\01-ArithmeticOperatorsBasics.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\01-ArithmeticOperatorsBasics.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\refint\01-ArithmeticOperatorsBasics.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\01-ArithmeticOperatorsBasics.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\01-ArithmeticOperatorsBasics.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\01-ArithmeticOperatorsBasics\obj\Debug\net10.0\ref\01-ArithmeticOperatorsBasics.dll

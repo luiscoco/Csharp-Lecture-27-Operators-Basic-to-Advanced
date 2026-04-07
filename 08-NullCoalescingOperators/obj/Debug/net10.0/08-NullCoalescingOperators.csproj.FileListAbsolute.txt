@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\bin\Debug\net10.0\08-NullCoalescingOperators.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\bin\Debug\net10.0\08-NullCoalescingOperators.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\bin\Debug\net10.0\08-NullCoalescingOperators.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\bin\Debug\net10.0\08-NullCoalescingOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\bin\Debug\net10.0\08-NullCoalescingOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\08-NullCoalescingOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\08-NullCoalescingOperators.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\08-NullCoalescingOperators.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\08-NullCoalescingOperators.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\08-NullCoalescingOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\refint\08-NullCoalescingOperators.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\08-NullCoalescingOperators.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\08-NullCoalescingOperators.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\08-NullCoalescingOperators\obj\Debug\net10.0\ref\08-NullCoalescingOperators.dll

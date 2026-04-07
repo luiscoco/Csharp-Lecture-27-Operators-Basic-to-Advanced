@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\bin\Debug\net10.0\12-MultiOperatorExpressionPractice.exe
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\bin\Debug\net10.0\12-MultiOperatorExpressionPractice.deps.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\bin\Debug\net10.0\12-MultiOperatorExpressionPractice.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\bin\Debug\net10.0\12-MultiOperatorExpressionPractice.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\bin\Debug\net10.0\12-MultiOperatorExpressionPractice.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\12-MultiOperatorExpressionPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\12-MultiOperatorExpressionPractice.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\12-MultiOperatorExpressionPractice.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\12-MultiOperatorExpressionPractice.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\12-MultiOperatorExpressionPractice.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\refint\12-MultiOperatorExpressionPractice.dll
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\12-MultiOperatorExpressionPractice.pdb
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\12-MultiOperatorExpressionPractice.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 27 Operators Basic to Advanced\12-MultiOperatorExpressionPractice\obj\Debug\net10.0\ref\12-MultiOperatorExpressionPractice.dll
